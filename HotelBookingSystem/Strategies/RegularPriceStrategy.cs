@@ -5,7 +5,11 @@
         public decimal CalculatePrice(decimal basePrice, int days, DateTime checkInDate)
         {
             // TODO: Реализовать расчет по обычному тарифу
-            throw new NotImplementedException();
+            if (days <= 0)
+            {
+                throw new ArgumentException("Количество дней должно быть больше нуля");
+            }
+            return basePrice * days;
         }
     }
 }

@@ -13,7 +13,11 @@
         // TODO: Реализовать метод расчета стоимости
         public virtual decimal CalculateTotalPrice(int days)
         {
-            throw new NotImplementedException();
+            if (days <= 0)
+            {
+                throw new ArgumentException("Количество дней должно быть больше нуля");
+            }
+            return BasePrice * days;
         }
     }
 }

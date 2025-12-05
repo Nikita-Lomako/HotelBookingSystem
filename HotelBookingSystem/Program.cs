@@ -10,6 +10,7 @@
             var notificationManager = new NotificationManager();
             notificationManager.AddNotification(new EmailNotification());
             notificationManager.AddNotification(new SMSNotification());
+            notificationManager.AddNotification(new PushNotification());
 
             // Инициализация менеджера отеля
             var hotelManager = new HotelManager(notificationManager);
@@ -75,14 +76,9 @@
                 Console.WriteLine($"Период: {days} ночей");
                 Console.WriteLine($"Заезд: {checkInDate:dd.MM.yyyy}");
 
-                // TODO: Раскомментировать после реализации стратегий
-                /*
                 Console.WriteLine($"Обычный тариф: {regularStrategy.CalculatePrice(basePrice, days, checkInDate)} руб.");
                 Console.WriteLine($"Выходной тариф: {weekendStrategy.CalculatePrice(basePrice, days, checkInDate)} руб.");
                 Console.WriteLine($"Сезонный тариф: {seasonalStrategy.CalculatePrice(basePrice, days, checkInDate)} руб.");
-                */
-
-                Console.WriteLine("⚠️  Реализуйте методы CalculatePrice в стратегиях");
             }
             catch (Exception ex)
             {
@@ -125,8 +121,6 @@
 
                 if (availableRooms.Count > 0)
                 {
-                    // TODO: Раскомментировать после реализации бронирования
-                    /*
                     var booking = hotelManager.CreateBooking(
                         availableRooms[0].RoomNumber,
                         "Иван Петров",
@@ -142,9 +136,6 @@
 
                     // Подтверждение бронирования
                     booking.Confirm();
-                    */
-
-                    Console.WriteLine("⚠️  Реализуйте систему бронирования");
                 }
             }
             catch (Exception ex)
@@ -159,8 +150,6 @@
 
             try
             {
-                // TODO: Раскомментировать после реализации статистики
-                /*
                 hotelManager.ShowHotelStatus();
 
                 var statistics = hotelManager.GetRoomStatistics();
@@ -169,9 +158,6 @@
                 {
                     Console.WriteLine($"  {stat.Key}: {stat.Value} номеров");
                 }
-                */
-
-                Console.WriteLine("⚠️  Реализуйте методы статистики в HotelManager");
             }
             catch (Exception ex)
             {

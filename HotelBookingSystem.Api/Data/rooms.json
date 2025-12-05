@@ -1,0 +1,58 @@
+[
+  {
+    "RoomNumber": "101",
+    "Type": 0,
+    "BasePrice": 2500,
+    "Capacity": 2,
+    "IsAvailable": true
+  },
+  {
+    "RoomNumber": "102",
+    "Type": 0,
+    "BasePrice": 2500,
+    "Capacity": 2,
+    "IsAvailable": true
+  },
+  {
+    "RoomNumber": "103",
+    "Type": 0,
+    "BasePrice": 2500,
+    "Capacity": 2,
+    "IsAvailable": true
+  },
+  {
+    "RoomNumber": "201",
+    "Type": 1,
+    "BasePrice": 4500,
+    "Capacity": 3,
+    "IsAvailable": true
+  },
+  {
+    "RoomNumber": "202",
+    "Type": 1,
+    "BasePrice": 4500,
+    "Capacity": 3,
+    "IsAvailable": true
+  },
+  {
+    "RoomNumber": "301",
+    "Type": 2,
+    "BasePrice": 7500,
+    "Capacity": 4,
+    "IsAvailable": true
+  },
+  {
+    "RoomNumber": "401",
+    "Type": 3,
+    "BasePrice": 5500,
+    "Capacity": 5,
+    "IsAvailable": true
+  },
+  {
+    "RoomNumber": "402",
+    "Type": 3,
+    "BasePrice": 5500,
+    "Capacity": 5,
+    "IsAvailable": true
+  }
+]

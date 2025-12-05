@@ -1,0 +1,14 @@
+[
+  {
+    "BookingId": "d5260f5c-1fe9-4b2f-83e7-1baa13bba01f",
+    "RoomNumber": "101",
+    "RoomType": 0,
+    "GuestName": "Nikita",
+    "GuestEmail": "as@mail.ru",
+    "CheckIn": "2025-12-06T00:00:00",
+    "CheckOut": "2025-12-16T00:00:00",
+    "TotalPrice": 25000,
+    "IsConfirmed": true,
+    "IsCancelled": false
+  }
+]
